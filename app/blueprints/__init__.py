@@ -13,6 +13,8 @@ def register_blueprints(app: Flask) -> None:
 
     from .ollama import bp as ollama_bp
     from .rag import bp as rag_bp
+    from .agent_harness import bp as agent_harness_bp
 
     app.register_blueprint(rag_bp)
     app.register_blueprint(ollama_bp)
+    app.register_blueprint(agent_harness_bp)
